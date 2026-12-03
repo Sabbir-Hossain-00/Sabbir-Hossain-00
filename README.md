@@ -39,18 +39,16 @@ CONST SABBIR = {
 }
 ```
 
-### Portfolio
-
-> *pending...*
-
-<p align="center"><strong>Loading...</strong></p>
+### 🌐 Portfolio
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Broken system!" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It's working!" />
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="It's working but you don't know how!" />
+  <a href="https://sabbir-hossain-00.web.app" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Visit My Portfolio"/>
+  </a>
+</p>
+
+<p align="center">
+  **Explore my projects, skills, experience, and journey as a developer.**
 </p>
 <br/>
 <br/>
