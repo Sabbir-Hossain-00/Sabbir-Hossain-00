@@ -97,12 +97,20 @@ A platform for job seekers and recruiters with real-time application tracking. B
 <br/>
 <br/>
 
+<!-- Top Languages -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabbir-Hossain-00&theme=neon&hide_border=false&include_all_commits=false&count_private=false&layout=compact" alt="Top Languages" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sabbir-Hossain-00&theme=neon&hide_border=false&layout=compact"
+    alt="Top Languages"
+  />
 </p>
 
+<!-- GitHub Streak -->
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=Sabbir-Hossain-00&theme=neon&hide_border=false" alt="GitHub Streak" />
+  <img
+    src="https://streak-stats.demolab.com/?user=Sabbir-Hossain-00&theme=neon&hide_border=false"
+    alt="GitHub Streak"
+  />
 </p>
 <br/>
 <br/>
