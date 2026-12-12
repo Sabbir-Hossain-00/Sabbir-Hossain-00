@@ -85,9 +85,9 @@ Manage, host, and book events seamlessly with an intuitive UI. Built using React
 
 ---
 
-🎯 **JobNest** — Job Listing & Apply Portal  
-A platform for job seekers and recruiters with real-time application tracking. Built with React, Node.js, and MongoDB.  
-🔗 [Live](https://jobnest.surge.sh/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/JobNest)
+🎯 Ziffy — Community Forum & Discussion Platform
+A full-stack community platform where users can share posts, join discussions, interact with communities, and access premium membership features. Includes admin moderation, Stripe payments, and analytics. Built with React, Node.js, Express, MongoDB, and Firebase.
+🔗  [Live](https://ziffy-00.web.app/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/Ziffy-Client)
 
 <br/>
 <br/>
