@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.ibb.co/h6brMZj/Black-and-White-Modern-Business-Linked-In-Banner-1-1.png" alt="Sabbir Hossain Banner" style="width:100%; height:auto;" />
+  <img src="https://i.ibb.co.com/cXtYz4rB/Black-and-White-Modern-Business-Linked-In-Banner-8.png" alt="Sabbir Hossain Banner" style="width:100%; height:auto;" />
 </p>
 
 <h1 align="center" id="macropower-title"> Hello there! I'm Sabbir Hossain</h1>
