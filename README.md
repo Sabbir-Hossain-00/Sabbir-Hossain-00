@@ -33,9 +33,7 @@ CONST SABBIR = {
   backend: ["Expressjs", "Nodejs"],
   frontend: ["HTML", "Javascript", "ReactJs", "CSS"],
   database: ["MongoDb"],
-  "cloud-server": ["AWS", "Gcloud", "DigitalOcean", "Heroku"],
-  architecture: ["microservices", "event-driven", "design system pattern"],
-  challenge: "I am doing All-In-One Toolbox for Developers. It's Muerta Toolbox."
+  "challenge: "I am doing All-In-One Toolbox for Developers. It's Muerta Toolbox."
 }
 ```
 
