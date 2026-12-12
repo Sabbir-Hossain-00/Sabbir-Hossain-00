@@ -73,6 +73,12 @@ Here are some of my top projects:
 
 ---
 
+🎯 **Ziffy** — Community Forum & Discussion Platform
+A full-stack community platform where users can share posts, join discussions, interact with communities includes admin moderation.
+🔗 [Live](https://ziffy-00.web.app/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/Ziffy-Client)
+
+---
+
 🎯 **HobMeet** — Hobby-Based Social Platform  
 Connect people with similar interests using real-time chat, group events, and personalized feeds. Built with MERN stack.  
 🔗 [Live](https://hobmeet-00.web.app/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/HobMeet-Client)
@@ -84,10 +90,6 @@ Manage, host, and book events seamlessly with an intuitive UI. Built using React
 🔗 [Live](https://eventra-00.web.app/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/Eventra-Client)
 
 ---
-
-🎯 Ziffy — Community Forum & Discussion Platform
-A full-stack community platform where users can share posts, join discussions, interact with communities, and access premium membership features. Includes admin moderation, Stripe payments, and analytics. Built with React, Node.js, Express, MongoDB, and Firebase.
-🔗  [Live](https://ziffy-00.web.app/) | [GitHub Repo](https://github.com/Sabbir-Hossain-00/Ziffy-Client)
 
 <br/>
 <br/>
